@@ -1,6 +1,6 @@
 Hopefully this page will be out of date soon, but as of 3/13/2016 you can't simply do this (go ahead and try it anyway, it might just work:)
 
-    apt-get install libttspico-utils
+    sudo apt-get install libttspico-utils
 
 If that didn't work, you'll need to build it yourself. Don't worry, it's easy. I thieved most of these instructions from [here](http://rpihome.blogspot.com/2015/02/installing-pico-tts.html). But that was written for wheezy and I found that it was a little trickier with jessie. Here we go:
 
