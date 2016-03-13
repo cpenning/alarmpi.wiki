@@ -4,7 +4,7 @@ Hopefully this page will be out of date soon, but as of 3/13/2016 you can't simp
 
 If that didn't work, you'll need to build it yourself. Don't worry, it's easy. I thieved most of these instructions from [here](http://rpihome.blogspot.com/2015/02/installing-pico-tts.html). But that was written for wheezy and I found that it was a little trickier with jessie. Here we go:
 
-First of all you need to open the file /etc/apt/sources.list and check it contains (uncommented) the following lines:
+First of all you need to open the file /etc/apt/sources.list and check it contains (the last line should be uncommented) the following lines:
 
     deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi
     # Uncomment line below then 'apt-get update' to enable 'apt-get source'
