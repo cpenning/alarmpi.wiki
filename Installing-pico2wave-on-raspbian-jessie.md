@@ -6,9 +6,9 @@ If that didn't work, you'll need to build it yourself. Don't worry, it's easy. I
 
 First of all you need to open the file /etc/apt/sources.list and check it contains (uncommented) the following lines:
 
-  deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi
-  # Uncomment line below then 'apt-get update' to enable 'apt-get source'
-  deb-src http://archive.raspbian.org/raspbian/ jessie main contrib non-free rpi
+    deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rpi
+    # Uncomment line below then 'apt-get update' to enable 'apt-get source'
+    deb-src http://archive.raspbian.org/raspbian/ jessie main contrib non-free rpi
 
 Then as it says in the comment, do:
 
